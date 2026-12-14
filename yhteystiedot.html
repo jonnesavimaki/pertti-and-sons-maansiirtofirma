@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Etusivu | Pertti & Sons Maansiirtofirma Oy</title>
+    <title>Yhteystiedot | Pertti & Sons Maansiirtofirma Oy</title>
     <link rel="stylesheet" href="css/style.css">
     <meta name="robots" content="noindex">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 </head>
+
 <body>
     <header>
         <nav>
@@ -30,5 +31,132 @@
     <div id="call-pertti" onclick="window.location.href='tel:+358000000000'">
         <img src="assets/icons/phone.svg" alt="Soita Pertin päivystysnumeroon">
     </div>
+
+    <main>
+ 
+        <!-- Yläosa -->
+        <section class="hero yhteystiedot-hero">
+ 
+            <div class="hero-content">
+ 
+                <h2>Ota yhteyttä</h2>
+ 
+                <p>
+                    Onko sinulla kysyttävää palveluistamme
+                    tai tarvitsetko apua maanrakennustöissä?
+                    Ota rohkeasti yhteyttä!
+                </p>
+ 
+            </div>
+ 
+        </section>
+ 
+        <!-- Yhteydenottolomake -->
+        <section class="yhteystiedot">
+ 
+            <h2>Lähetä meille viesti</h2>
+ 
+            <p>
+                Onko sinulla kysyttävää palveluistamme
+                tai tarvitsetko apua maanrakennustöissä?
+                Lähetä Pertille viesti alla olevalla lomakkeella!
+            </p>
+ 
+            <form class="yhteydenottolomake">
+ 
+                <div class="form-group">
+                    <label for="nimi">Nimi</label>
+ 
+                    <input
+                        type="text"
+                        id="nimi"
+                        name="nimi"
+                        placeholder="Kirjoita nimesi"
+                        autocomplete="name"
+                        required>
+                </div>
+ 
+                <div class="form-group">
+                    <label for="sahkoposti">Sähköposti</label>
+ 
+                    <input
+                        type="email"
+                        id="sahkoposti"
+                        name="sahkoposti"
+                        placeholder="esimerkki@email.com"
+                        autocomplete="email"
+                        required>
+                </div>
+ 
+                <div class="form-group">
+                    <label for="puhelin">Puhelinnumero</label>
+ 
+                    <input
+                        type="tel"
+                        id="puhelin"
+                        name="puhelin"
+                        placeholder="040 123 4567"
+                        autocomplete="tel"
+                        required>
+                </div>
+ 
+                <div class="form-group">
+                    <label for="viesti">Viesti</label>
+ 
+                    <textarea
+                        id="viesti"
+                        name="viesti"
+                        rows="6"
+                        placeholder="Kirjoita viestisi tähän..."
+                        required></textarea>
+                </div>
+ 
+                <button type="submit">
+                    Lähetä viesti
+                </button>
+ 
+            </form>
+ 
+        </section>
+ 
+        <!-- Yrityksen sijainti -->
+        <section class="sijainti">
+ 
+            <h2>Meidän sijaintimme</h2>
+ 
+            <p>
+                Löydät Pertti & Sons Maansiirtofirma Oy:n
+                alla olevasta osoitteesta.
+            </p>
+ 
+            <address>
+                <strong>Pertti & Sons Maansiirtofirma Oy</strong><br>
+                Perttiläntie<br>
+                08500 Lohja
+            </address>
+ 
+            <div class="kartta">
+ 
+                <iframe
+                    src="https://maps.google.com/maps?q=60.27607083026161, 24.142621425106615&z=15&output=embed"
+                    width="600"
+                    height="400"
+                    style="border:0;"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Pertti & Sons Maansiirtofirma Oy:n sijainti">
+                </iframe>
+ 
+            </div>
+ 
+        </section>
+ 
+    </main>
+ 
+    <!-- Alatunniste -->
+    <footer>
+        <p>&copy; 2026 Pertti & Sons Maansiirtofirma Oy</p>
+    </footer>
+ 
 </body>
 </html>

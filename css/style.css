@@ -40,7 +40,7 @@ main {
     justify-content: center;
     text-align: left;
     padding: 50px 20px;
-    background-image: url('/assets/img/hero.jpg');
+    background-image: url('../assets/img/hero.jpg');
     background-size: cover;
     background-position: 100% 80%;
     min-height: 400px;
@@ -122,4 +122,86 @@ header nav li a {
 
 #call-pertti img:hover {
     transition: transform 0.3s ease-in-out;
+}
+
+/* Kaluston tyyli*/
+
+/*  KALUSTO */
+
+.kalusto {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 30px;
+}
+
+.kalusto h2 {
+    margin: 40px 0 25px;
+    font-size: 28px;
+}
+
+
+.kalusto-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.kalusto-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+
+    transition: transform 0.3s ease;
+}
+
+.kalusto-card:hover {
+    transform: translateY(-5px);
+}
+
+/* KUVAT */
+
+.kalusto-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.kalusto-card h3 {
+    font-size: 21px;
+    padding: 20px 20px 10px;
+    margin: 0;
+}
+
+
+.kalusto-card p {
+    font-size: 16px;
+    padding: 0 20px 25px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.lapio-kuva {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.lapio-kuva img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 65% 70%;
+    transform: scale(1.5);
+    display: block;
+}
+
+.kuormaauto-kuva {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center 60%;
 }

@@ -22,7 +22,7 @@ header nav {
   align-items: center;
   justify-content: space-between;
   text-decoration: none;
-  font-family: "Inter", sans-serif;
+  font-family: "Lexend", sans-serif;
 }
 
 main {
@@ -40,7 +40,7 @@ main {
     justify-content: center;
     text-align: left;
     padding: 50px 20px;
-    background-image: url('../assets/img/hero.jpg');
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.0), rgba(0, 0, 0, 0)), url('../assets/img/hero.jpg');
     background-size: cover;
     background-position: 100% 80%;
     min-height: 400px;
@@ -55,6 +55,17 @@ main {
     align-self: center;
 }
 
+.hero-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 6px #00000069;
+}
+
+.hero-content p {
+    max-width: 60%;
+    text-shadow: 2px 2px 6px #00000069;
+}
+
 header nav a {
     text-decoration: none;
     color: rgb(30, 24, 24);
@@ -63,7 +74,7 @@ header nav a {
 }
 
 header nav a h1 {
-  font-size: 1.5rem;
+  font-size: 1.2rem;
   font-weight: 400;
   margin: 0px;
 }
@@ -72,6 +83,10 @@ header nav ul {
   display: flex;
   flex-wrap: nowrap;
   justify-content: space-between;
+}
+
+#menu-toggle {
+    display: none;
 }
 
 header nav li {
@@ -124,8 +139,118 @@ header nav li a {
     transition: transform 0.3s ease-in-out;
 }
 
+@media (max-width: 768px) {
+    body.menu-open {
+        overflow: hidden;
+    }
+
+    header nav {
+        position: relative;
+        width: 100%;
+        height: 64px;
+        box-sizing: border-box;
+        justify-content: center;
+        background: white;
+        overflow: hidden;
+        transition: height 0.3s ease;
+    }
+
+    header nav > a {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        padding: 0;
+        text-align: center;
+        transform: translate(-50%, -50%);
+    }
+
+    header nav a h1 {
+        font-size: 1rem;
+    }
+
+    #menu-toggle {
+        display: block;
+        position: absolute;
+        top: 50%;
+        right: 5%;
+        transform: translateY(-50%);
+        padding: 8px;
+        border: 0;
+        background: none;
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+
+    header nav ul {
+        display: none;
+    }
+
+    header nav.menu-open {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        z-index: 10;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    header nav.menu-open > a {
+        top: 20px;
+        transform: translateX(-50%);
+    }
+
+    header nav.menu-open #menu-toggle {
+        top: 16px;
+        transform: none;
+    }
+
+    header nav.menu-open ul {
+        display: flex;
+        position: static;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    header nav.menu-open .btn-header {
+        margin: 0;
+    }
+
+    header nav.menu-open li a {
+        font-size: 1.25rem;
+    }
+
+    .hero-content {
+        margin-top: 30px;
+        text-align: center;
+    }
+
+    .hero-content p {
+        max-width: 100%;
+    }
+    #etusivu-hero {
+        min-height: 300px;
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../assets/img/hero.jpg');
+        background-size: cover;
+        background-position: 100% 80%;
+    }
+}
+
 
 /*  KALUSTO */
+
+#kalusto-hero {
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.0), rgba(0, 0, 0, 0)), url('../assets/img/kalusto-hero.jpg');
+    background-size: cover;
+    background-position: 100% 50%;
+    min-height: 600px;
+}
 
 .kalusto {
     max-width: 1200px;
@@ -205,8 +330,26 @@ header nav li a {
     object-position: center 60%;
 }
 
+@media (max-width: 768px) {
+    .kalusto-grid {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+    #kalusto-hero {
+        min-height: 300px;
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../assets/img/kalusto-hero.jpg');
+        background-size: cover;
+        background-position: 100% 50%;
+    }
+    
+}
 /*   Yhteystietosivuston jutut */
 
+#contact-hero {
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.0), rgba(0, 0, 0, 0)), url('../assets/img/contact-hero.jpg');
+    background-size: cover;
+    background-position: 100% 50%;
+    min-height: 400px;
+}
 
 .yhteystiedot {
     max-width: 900px;
@@ -377,6 +520,12 @@ header nav li a {
     .kartta iframe {
         height: 300px;
     }
+    #contact-hero {
+        min-height: 300px;
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../assets/img/contact-hero.jpg');
+        background-size: cover;
+        background-position: 100% 50%;
+    }
 }
 
 footer {
@@ -384,4 +533,5 @@ footer {
     padding: 30px;
     background-color: #333;
     color: white;
+    font-family: "Lexend", sans-serif;
 }

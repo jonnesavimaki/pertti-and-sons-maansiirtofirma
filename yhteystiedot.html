@@ -15,7 +15,8 @@
     <header>
         <nav>
             <a href="index.html"><h1>Pertti & Sons Maansiirtofirma Oy</h1></a>
-            <ul>
+            <button id="menu-toggle" type="button" aria-label="Valikko" aria-controls="site-menu" aria-expanded="false">☰</button>
+            <ul id="site-menu">
                 <li class="btn-header">
                     <a href="index.html">Etusivu</a>
                 </li>
@@ -35,7 +36,7 @@
     <main>
  
         <!-- Yläosa -->
-        <section class="hero yhteystiedot-hero">
+        <section class="hero yhteystiedot-hero" id="contact-hero">
  
             <div class="hero-content">
  
@@ -157,6 +158,18 @@
     <footer>
         <p>&copy; 2026 Pertti & Sons Maansiirtofirma Oy</p>
     </footer>
- 
+    <script>
+        const menuButton = document.querySelector("#menu-toggle");
+        const nav = menuButton.closest("nav");
+
+        menuButton.addEventListener("click", () => {
+            const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+            menuButton.setAttribute("aria-expanded", String(!isOpen));
+            menuButton.setAttribute("aria-label", isOpen ? "Avaa valikko" : "Sulje valikko");
+            menuButton.textContent = isOpen ? "☰" : "×";
+            nav.classList.toggle("menu-open", !isOpen);
+            document.body.classList.toggle("menu-open", !isOpen);
+        });
+    </script>
 </body>
 </html>

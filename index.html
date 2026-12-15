@@ -9,12 +9,14 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
         <nav>
             <a href="index.html"><h1>Pertti & Sons Maansiirtofirma Oy</h1></a>
-            <ul>
+            <button id="menu-toggle" type="button" aria-label="Valikko" aria-controls="site-menu" aria-expanded="false">☰</button>
+            <ul id="site-menu">
                 <li class="btn-header">
                     <a href="index.html">Etusivu</a>
                 </li>
@@ -31,10 +33,10 @@
         <img src="assets/icons/phone.svg" alt="Soita Pertin päivystysnumeroon">
     </div>
     <main>
-        <div class="hero">
+        <div class="hero" id="etusivu-hero">
             <div class="hero-content">
-                <h2>Maansiirto- ja kaivuutyöt</h2>
-                <p>Pertti & Sons Maansiirtofirma Oy on luotettava kumppani maansiirto- ja kaivuutöissä.<br>Tarjoamme ammattitaitoista palvelua niin yksityisille kuin yrityksillekin.</p>
+                <h2>Ensin, oli Pertti.</h2>
+                <p>Pertti aloitti yritystoiminnan vuonna 1948, työskennellen pääosin käsityökalujen avulla.<br>Pitkäjänteisen uurastukseny jälkeen, on uuden sukupolven myötä yritystoiminta laajentunut kattamaan myös koneeelliset työt.<br>Kun Pertin jälkikasvu, Pertti Jr., Kimmo, ja Rami kasvoivat vanhemmiksi, heidän roolinsa yrityksessä kasvoi.<br>Pertti & Sons Maansiirtofirma Oy ei ole enää vain yhden miehen elinkeino, vaan alallaan merkittävä tekijä.</p>
             </div>
         </div>
     </main>
@@ -42,5 +44,18 @@
     <footer>
         <p>&copy; 2026 Pertti & Sons Maansiirtofirma Oy</p>
     </footer>
+    <script>
+        const menuButton = document.querySelector("#menu-toggle");
+        const nav = menuButton.closest("nav");
+
+        menuButton.addEventListener("click", () => {
+            const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+            menuButton.setAttribute("aria-expanded", String(!isOpen));
+            menuButton.setAttribute("aria-label", isOpen ? "Avaa valikko" : "Sulje valikko");
+            menuButton.textContent = isOpen ? "☰" : "×";
+            nav.classList.toggle("menu-open", !isOpen);
+            document.body.classList.toggle("menu-open", !isOpen);
+        });
+    </script>
 </body>
 </html>

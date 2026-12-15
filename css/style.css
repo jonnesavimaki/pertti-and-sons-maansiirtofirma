@@ -29,7 +29,7 @@ main {
     display: flex;
     flex-direction: column;
     width: 100%;
-    font-family: "Inter", sans-serif;
+    font-family: "Lexend", sans-serif;
 
 }
 
@@ -65,6 +65,56 @@ main {
     max-width: 60%;
     text-shadow: 2px 2px 6px #00000069;
 }
+
+.hinnasto {
+    width: min(80%, 900px);
+    margin: 60px auto;
+}
+
+.hinnasto h2 {
+    margin: 0 0 24px;
+    font-size: 32px;
+    text-align: center;
+}
+
+.hinnasto-taulukko {
+    overflow-x: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.hinnasto table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.hinnasto th,
+.hinnasto td {
+    padding: 18px 24px;
+    border-bottom: 1px solid #e5e5e5;
+    text-align: left;
+}
+
+.hinnasto th {
+    background: #333;
+    color: white;
+    font-weight: 600;
+}
+
+.hinnasto th:last-child,
+.hinnasto td:last-child {
+    text-align: right;
+}
+
+.hinnasto tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.hinnasto tbody tr:nth-child(even) {
+    background: #f7f7f7;
+}
+
 
 header nav a {
     text-decoration: none;
@@ -142,6 +192,20 @@ header nav li a {
 @media (max-width: 768px) {
     body.menu-open {
         overflow: hidden;
+    }
+
+    .hinnasto {
+        width: calc(100% - 30px);
+        margin: 40px auto;
+    }
+
+    .hinnasto h2 {
+        font-size: 26px;
+    }
+
+    .hinnasto th,
+    .hinnasto td {
+        padding: 14px 12px;
     }
 
     header nav {

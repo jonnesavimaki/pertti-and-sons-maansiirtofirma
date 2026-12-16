@@ -509,6 +509,20 @@ header nav li a {
     background-color: #d18b24;
 }
 
+#onnistumisviesti {
+    color: green;
+    background-color: #e6ffe6;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+#onnistumisviesti[hidden] {
+    display: none;
+}
+
+
 /* Kartta */
 
 .sijainti {
@@ -598,4 +612,36 @@ footer {
     background-color: #333;
     color: white;
     font-family: "Lexend", sans-serif;
+}
+
+/*Lighbox jutut*/
+
+.kalusto-kuva {
+    width: 250px;
+    cursor: pointer;
+}
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+}
+
+.sulje {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
 }

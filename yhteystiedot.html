@@ -8,7 +8,7 @@
     <meta name="robots" content="noindex">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -116,6 +116,10 @@
                     Lähetä viesti
                 </button>
  
+                <p id="onnistumisviesti" role="status" hidden>
+                ✅ Viesti lähetetty onnistuneesti!
+                </p>
+
             </form>
  
         </section>
@@ -170,6 +174,18 @@
             nav.classList.toggle("menu-open", !isOpen);
             document.body.classList.toggle("menu-open", !isOpen);
         });
+    </script>
+    <script>
+    const lomake = document.querySelector(".yhteydenottolomake");
+    const onnistumisviesti = document.getElementById("onnistumisviesti");
+
+    lomake.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        onnistumisviesti.hidden = false;
+
+        lomake.reset();
+    });
     </script>
 </body>
 </html>
